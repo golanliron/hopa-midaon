@@ -337,16 +337,20 @@ html,body{overflow-x:hidden}
   transition:transform .25s cubic-bezier(.3,1.4,.5,1)}
 .logos li:hover img{transform:scale(1.07)}
 /* סימנים מאונכים: בגובה שורה אחיד הם יוצאים קטנים משאר הלוגואים */
-.logos li.tall{height:88px}
+.logos li.tall{height:86px}
 .logos li.tall img{max-width:120px}
-/* סמל ירושלים רחב ושטוח, עם הרבה אוויר בתוך הקובץ, ולכן נקרא קטן מהשאר */
-.logos li.wide{height:74px}
-.logos li.wide img{max-width:210px}
+/* סימנים רחבים ושטוחים, שצריכים רוחב כדי להיקרא */
+.logos li.wide{height:52px}
+.logos li.wide img{max-width:220px}
+/* נחלים ומבואות החרמון מגיעים עם הרבה אוויר בתוך הקובץ, ולכן נראים קטנים */
+.logos li.boxed{height:80px}
 @media (max-width:560px){
   .logos{gap:30px 34px}
   .logos li{height:48px}
   .logos img{max-width:140px}
-  .logos li.tall{height:68px}
+  .logos li.tall{height:66px}
+  .logos li.wide{height:40px}
+  .logos li.boxed{height:62px}
 }
 
 /* ---------- סיום ---------- */
@@ -749,19 +753,20 @@ footer p + p{margin-top:6px}
     <h2 id="h-partners">השותפים שלנו</h2>
     <p class="sub">הגופים שהולכים איתנו בדרך, ומאפשרים לבוגרים שלנו להמשיך קדימה.</p>
     <ul class="logos">
-      <li><img src="partners/welfare-ministry.png" alt="משרד העבודה והרווחה" width="378" height="110" loading="lazy" decoding="async"></li>
-      <li class="wide"><img src="partners/jerusalem.png" alt="עיריית ירושלים" width="234" height="110" loading="lazy" decoding="async"></li>
+      <li><img src="partners/welfare-ministry.png" alt="משרד העבודה, הרווחה והשירותים החברתיים" width="378" height="110" loading="lazy" decoding="async"></li>
+      <li><img src="partners/jerusalem.png" alt="עיריית ירושלים" width="234" height="110" loading="lazy" decoding="async"></li>
       <li class="tall"><img src="partners/berelowitz.png" alt="קרן ברלוביץ׳" width="170" height="206" loading="lazy" decoding="async"></li>
       <li><img src="partners/mega-or.png" alt="מגה אור" width="248" height="110" loading="lazy" decoding="async"></li>
       <li><img src="partners/yahalom.png" alt="יהלום ביאר שמאי" width="257" height="110" loading="lazy" decoding="async"></li>
-      <li><img src="partners/gutwirth.png" alt="קרן אהרון גוטווירט" width="552" height="108" loading="lazy" decoding="async"></li>
+      <li class="wide"><img src="partners/gutwirth.png" alt="קרן אהרון גוטווירט" width="714" height="139" loading="lazy" decoding="async"></li>
       <li><img src="partners/ort-israel.png" alt="אורט ישראל" width="214" height="110" loading="lazy" decoding="async"></li>
       <li><img src="partners/ort-arava.png" alt="אורט בית הערבה" width="154" height="110" loading="lazy" decoding="async"></li>
-      <li><img src="partners/atid.png" alt="רשת עתיד" width="302" height="118" loading="lazy" decoding="async"></li>
-      <li><img src="partners/amal.png" alt="רשת עמל" width="188" height="110" loading="lazy" decoding="async"></li>
-      <li><img src="partners/dror.png" alt="דרור בתי חינוך" width="388" height="110" loading="lazy" decoding="async"></li>
-      <li><img src="partners/mevoot-hermon.png" alt="מועצה אזורית מבואות החרמון" width="171" height="110" loading="lazy" decoding="async"></li>
-      <li><img src="partners/hatzor.png" alt="חצור הגלילית" width="283" height="110" loading="lazy" decoding="async"></li>
+      <li><img src="partners/atid.png" alt="רשת עתיד" width="302" height="120" loading="lazy" decoding="async"></li>
+      <li><img src="partners/amal.png" alt="רשת עמל" width="206" height="120" loading="lazy" decoding="async"></li>
+      <li><img src="partners/dror.png" alt="דרור בתי חינוך" width="304" height="86" loading="lazy" decoding="async"></li>
+      <li class="boxed"><img src="partners/nachalim.png" alt="נחלים, בית מיוחד לחינוך קהילתי שלומי" width="398" height="288" loading="lazy" decoding="async"></li>
+      <li class="boxed"><img src="partners/mevoot-hermon.png" alt="מועצה אזורית מבואות החרמון" width="392" height="252" loading="lazy" decoding="async"></li>
+      <li><img src="partners/hatzor.png" alt="חצור הגלילית" width="258" height="100" loading="lazy" decoding="async"></li>
     </ul>
   </div>
 </section>
