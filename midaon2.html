@@ -328,23 +328,24 @@ html,body{overflow-x:hidden}
 .partners-inner{max-width:1100px;margin:0 auto}
 .partners h2{font-weight:900;font-size:clamp(34px,6.4vw,62px);line-height:1;letter-spacing:-.035em}
 .partners .sub{font-size:clamp(17px,2vw,20px);color:var(--ink-2);margin:14px auto 0;max-width:42ch}
-/* שמונה שותפים: 4+4 בדסקטופ, 2 בטור בנייד — בלי לוגו יתום בשורה נפרדת */
-.logos{list-style:none;margin:42px 0 0;padding:0;display:grid;gap:18px;
-  grid-template-columns:repeat(2,1fr);justify-items:center}
-@media (min-width:620px){.logos{grid-template-columns:repeat(4,1fr)}}
-.logos li{width:100%;max-width:200px}
-.logo-card{background:var(--paper);border-radius:20px;padding:18px;height:132px;overflow:hidden;
-  display:flex;align-items:center;justify-content:center;box-shadow:0 3px 0 rgba(35,31,32,.07);
-  transition:transform .25s cubic-bezier(.3,1.4,.5,1),box-shadow .25s}
-.logo-card img{width:100%;height:100%;object-fit:contain}
-/* סימן ברלוביץ׳ מגיע עם רקע נייר אפרפר ולא אחיד. multiply מפיל אותו אל הכרטיס הלבן,
-   כך שהסימן לא יושב בתוך קופסה אפורה כמו בשאר הלוגואים */
-.logo-card.cream img{mix-blend-mode:multiply}
-.logo-card:hover{transform:translateY(-5px);box-shadow:0 10px 0 rgba(232,52,138,.18)}
-.logo-name{display:block;margin-top:10px;font-size:14px;font-weight:700;color:var(--ink-2);line-height:1.35}
-@media (max-width:420px){
-  .logos{grid-template-columns:repeat(2,1fr);gap:14px}
-  .logo-card{height:112px;padding:14px}
+/* הלוגואים יושבים ישר על רקע החול, בלי כרטיס. multiply מפיל את הרקע הלבן
+   שמגיע בתוך קובצי הלוגו עצמם, כך שכולם נראים שקופים על אותו רקע */
+/* flex ולא grid, כדי שהשורה האחרונה תתמרכז ולא תיצמד לצד */
+.logos{list-style:none;margin:46px 0 0;padding:0;display:flex;flex-wrap:wrap;
+  justify-content:center;align-items:flex-start;gap:40px 46px}
+.logos li{width:168px}
+.logo-card{height:88px;display:flex;align-items:center;justify-content:center}
+.logo-card img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;
+  mix-blend-mode:multiply;transition:transform .25s cubic-bezier(.3,1.4,.5,1)}
+.logo-card:hover img{transform:scale(1.07)}
+/* סימן ברלוביץ׳ מאונך וצר, ובגובה האחיד הוא יוצא קטן משאר הלוגואים */
+.logo-card.cream{height:112px}
+.logo-name{display:block;margin-top:14px;font-size:14px;font-weight:700;color:var(--ink-2);line-height:1.35}
+@media (max-width:560px){
+  .logos{gap:32px 28px}
+  .logos li{width:132px}
+  .logo-card{height:72px}
+  .logo-card.cream{height:92px}
 }
 
 /* ---------- סיום ---------- */
@@ -748,7 +749,7 @@ footer p + p{margin-top:6px}
     <p class="sub">הגופים שהולכים איתנו בדרך, ומאפשרים לבוגרים שלנו להמשיך קדימה.</p>
     <ul class="logos">
       <li>
-        <div class="logo-card cream"><img src="partners/berelowitz.jpg" alt="קרן ברלוביץ׳" width="225" height="224" loading="lazy" decoding="async"></div>
+        <div class="logo-card cream"><img src="partners/berelowitz.png" alt="קרן ברלוביץ׳" width="170" height="206" loading="lazy" decoding="async"></div>
         <span class="logo-name">קרן ברלוביץ׳</span>
       </li>
       <li>
@@ -776,7 +777,7 @@ footer p + p{margin-top:6px}
         <span class="logo-name">אורט בית הערבה</span>
       </li>
       <li>
-        <div class="logo-card"><img src="partners/atid.jpg" alt="רשת עתיד" width="400" height="400" loading="lazy" decoding="async"></div>
+        <div class="logo-card"><img src="partners/atid.png" alt="רשת עתיד" width="302" height="122" loading="lazy" decoding="async"></div>
         <span class="logo-name">רשת עתיד</span>
       </li>
     </ul>
