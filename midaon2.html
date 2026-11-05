@@ -328,24 +328,25 @@ html,body{overflow-x:hidden}
 .partners-inner{max-width:1100px;margin:0 auto}
 .partners h2{font-weight:900;font-size:clamp(34px,6.4vw,62px);line-height:1;letter-spacing:-.035em}
 .partners .sub{font-size:clamp(17px,2vw,20px);color:var(--ink-2);margin:14px auto 0;max-width:42ch}
-/* הלוגואים יושבים ישר על רקע החול, בלי כרטיס. multiply מפיל את הרקע הלבן
-   שמגיע בתוך קובצי הלוגו עצמם, כך שכולם נראים שקופים על אותו רקע */
-/* flex ולא grid, כדי שהשורה האחרונה תתמרכז ולא תיצמד לצד */
-.logos{list-style:none;margin:46px 0 0;padding:0;display:flex;flex-wrap:wrap;
-  justify-content:center;align-items:flex-start;gap:40px 46px}
-.logos li{width:168px}
-.logo-card{height:88px;display:flex;align-items:center;justify-content:center}
-.logo-card img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;
-  mix-blend-mode:multiply;transition:transform .25s cubic-bezier(.3,1.4,.5,1)}
-.logo-card:hover img{transform:scale(1.07)}
-/* סימן ברלוביץ׳ מאונך וצר, ובגובה האחיד הוא יוצא קטן משאר הלוגואים */
-.logo-card.cream{height:112px}
-.logo-name{display:block;margin-top:14px;font-size:14px;font-weight:700;color:var(--ink-2);line-height:1.35}
+/* הלוגואים שקופים ויושבים ישר על רקע החול, בלי כרטיס ובלי שם מתחת.
+   flex ולא grid, כדי שהשורה האחרונה תתמרכז ולא תיצמד לצד */
+.logos{list-style:none;margin:48px 0 0;padding:0;display:flex;flex-wrap:wrap;
+  justify-content:center;align-items:center;gap:40px 52px}
+.logos li{height:62px;display:flex;align-items:center;justify-content:center}
+.logos img{max-height:100%;width:auto;max-width:190px;object-fit:contain;
+  transition:transform .25s cubic-bezier(.3,1.4,.5,1)}
+.logos li:hover img{transform:scale(1.07)}
+/* סימנים מאונכים: בגובה שורה אחיד הם יוצאים קטנים משאר הלוגואים */
+.logos li.tall{height:88px}
+.logos li.tall img{max-width:120px}
+/* סמל ירושלים רחב ושטוח, עם הרבה אוויר בתוך הקובץ, ולכן נקרא קטן מהשאר */
+.logos li.wide{height:74px}
+.logos li.wide img{max-width:210px}
 @media (max-width:560px){
-  .logos{gap:32px 28px}
-  .logos li{width:132px}
-  .logo-card{height:72px}
-  .logo-card.cream{height:92px}
+  .logos{gap:30px 34px}
+  .logos li{height:48px}
+  .logos img{max-width:140px}
+  .logos li.tall{height:68px}
 }
 
 /* ---------- סיום ---------- */
@@ -748,38 +749,19 @@ footer p + p{margin-top:6px}
     <h2 id="h-partners">השותפים שלנו</h2>
     <p class="sub">הגופים שהולכים איתנו בדרך, ומאפשרים לבוגרים שלנו להמשיך קדימה.</p>
     <ul class="logos">
-      <li>
-        <div class="logo-card cream"><img src="partners/berelowitz.png" alt="קרן ברלוביץ׳" width="170" height="206" loading="lazy" decoding="async"></div>
-        <span class="logo-name">קרן ברלוביץ׳</span>
-      </li>
-      <li>
-        <div class="logo-card"><img src="partners/mega-or.png" alt="מגה אור" width="530" height="268" loading="lazy" decoding="async"></div>
-        <span class="logo-name">מגה אור</span>
-      </li>
-      <li>
-        <div class="logo-card"><img src="partners/yahalom.png" alt="יהלום ביאר שמאי" width="431" height="171" loading="lazy" decoding="async"></div>
-        <span class="logo-name">יהלום ביאר שמאי</span>
-      </li>
-      <li>
-        <div class="logo-card"><img src="partners/jerusalem.png" alt="עיריית ירושלים" width="323" height="156" loading="lazy" decoding="async"></div>
-        <span class="logo-name">עיריית ירושלים</span>
-      </li>
-      <li>
-        <div class="logo-card"><img src="partners/welfare-ministry.png" alt="משרד העבודה, הרווחה והשירותים החברתיים" width="225" height="225" loading="lazy" decoding="async"></div>
-        <span class="logo-name">משרד העבודה והרווחה</span>
-      </li>
-      <li>
-        <div class="logo-card"><img src="partners/ort-israel.jpg" alt="אורט ישראל" width="225" height="225" loading="lazy" decoding="async"></div>
-        <span class="logo-name">אורט ישראל</span>
-      </li>
-      <li>
-        <div class="logo-card"><img src="partners/ort-arava.jpg" alt="אורט בית הערבה" width="200" height="128" loading="lazy" decoding="async"></div>
-        <span class="logo-name">אורט בית הערבה</span>
-      </li>
-      <li>
-        <div class="logo-card"><img src="partners/atid.png" alt="רשת עתיד" width="302" height="122" loading="lazy" decoding="async"></div>
-        <span class="logo-name">רשת עתיד</span>
-      </li>
+      <li><img src="partners/welfare-ministry.png" alt="משרד העבודה והרווחה" width="378" height="110" loading="lazy" decoding="async"></li>
+      <li class="wide"><img src="partners/jerusalem.png" alt="עיריית ירושלים" width="234" height="110" loading="lazy" decoding="async"></li>
+      <li class="tall"><img src="partners/berelowitz.png" alt="קרן ברלוביץ׳" width="170" height="206" loading="lazy" decoding="async"></li>
+      <li><img src="partners/mega-or.png" alt="מגה אור" width="248" height="110" loading="lazy" decoding="async"></li>
+      <li><img src="partners/yahalom.png" alt="יהלום ביאר שמאי" width="257" height="110" loading="lazy" decoding="async"></li>
+      <li><img src="partners/gutwirth.png" alt="קרן אהרון גוטווירט" width="552" height="108" loading="lazy" decoding="async"></li>
+      <li><img src="partners/ort-israel.png" alt="אורט ישראל" width="214" height="110" loading="lazy" decoding="async"></li>
+      <li><img src="partners/ort-arava.png" alt="אורט בית הערבה" width="154" height="110" loading="lazy" decoding="async"></li>
+      <li><img src="partners/atid.png" alt="רשת עתיד" width="302" height="118" loading="lazy" decoding="async"></li>
+      <li><img src="partners/amal.png" alt="רשת עמל" width="188" height="110" loading="lazy" decoding="async"></li>
+      <li><img src="partners/dror.png" alt="דרור בתי חינוך" width="388" height="110" loading="lazy" decoding="async"></li>
+      <li><img src="partners/mevoot-hermon.png" alt="מועצה אזורית מבואות החרמון" width="171" height="110" loading="lazy" decoding="async"></li>
+      <li><img src="partners/hatzor.png" alt="חצור הגלילית" width="283" height="110" loading="lazy" decoding="async"></li>
     </ul>
   </div>
 </section>
