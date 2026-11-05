@@ -322,6 +322,31 @@ html,body{overflow-x:hidden}
 .quote-by{margin-top:18px;font-weight:800;font-size:17px;color:var(--pink-deep)}
 .quote-by span{display:block;font-weight:500;font-size:15px;color:var(--ink-2)}
 
+/* ---------- השותפים ---------- */
+.partners{background:var(--sand);padding:84px var(--gutter) 88px;text-align:center;
+  border-top:6px solid var(--yellow)}
+.partners-inner{max-width:1100px;margin:0 auto}
+.partners h2{font-weight:900;font-size:clamp(34px,6.4vw,62px);line-height:1;letter-spacing:-.035em}
+.partners .sub{font-size:clamp(17px,2vw,20px);color:var(--ink-2);margin:14px auto 0;max-width:42ch}
+/* שמונה שותפים: 4+4 בדסקטופ, 2 בטור בנייד — בלי לוגו יתום בשורה נפרדת */
+.logos{list-style:none;margin:42px 0 0;padding:0;display:grid;gap:18px;
+  grid-template-columns:repeat(2,1fr);justify-items:center}
+@media (min-width:620px){.logos{grid-template-columns:repeat(4,1fr)}}
+.logos li{width:100%;max-width:200px}
+.logo-card{background:var(--paper);border-radius:20px;padding:18px;height:132px;overflow:hidden;
+  display:flex;align-items:center;justify-content:center;box-shadow:0 3px 0 rgba(35,31,32,.07);
+  transition:transform .25s cubic-bezier(.3,1.4,.5,1),box-shadow .25s}
+.logo-card img{width:100%;height:100%;object-fit:contain}
+/* סימן ברלוביץ׳ מגיע עם רקע נייר אפרפר ולא אחיד. multiply מפיל אותו אל הכרטיס הלבן,
+   כך שהסימן לא יושב בתוך קופסה אפורה כמו בשאר הלוגואים */
+.logo-card.cream img{mix-blend-mode:multiply}
+.logo-card:hover{transform:translateY(-5px);box-shadow:0 10px 0 rgba(232,52,138,.18)}
+.logo-name{display:block;margin-top:10px;font-size:14px;font-weight:700;color:var(--ink-2);line-height:1.35}
+@media (max-width:420px){
+  .logos{grid-template-columns:repeat(2,1fr);gap:14px}
+  .logo-card{height:112px;padding:14px}
+}
+
 /* ---------- סיום ---------- */
 .finale{background:var(--pink);color:#fff;text-align:center;padding:110px var(--gutter) 100px;position:relative;overflow:hidden}
 .finale .fsun{width:120px;height:120px;margin:0 auto 26px;--sun-ray:#FFF200;--sun-core:#E8348A}
@@ -716,6 +741,47 @@ footer p + p{margin-top:6px}
     </div>
   </section>
 </main>
+
+<section class="partners" aria-labelledby="h-partners">
+  <div class="partners-inner">
+    <h2 id="h-partners">השותפים שלנו</h2>
+    <p class="sub">הגופים שהולכים איתנו בדרך, ומאפשרים לבוגרים שלנו להמשיך קדימה.</p>
+    <ul class="logos">
+      <li>
+        <div class="logo-card cream"><img src="partners/berelowitz.jpg" alt="קרן ברלוביץ׳" width="225" height="224" loading="lazy" decoding="async"></div>
+        <span class="logo-name">קרן ברלוביץ׳</span>
+      </li>
+      <li>
+        <div class="logo-card"><img src="partners/mega-or.png" alt="מגה אור" width="530" height="268" loading="lazy" decoding="async"></div>
+        <span class="logo-name">מגה אור</span>
+      </li>
+      <li>
+        <div class="logo-card"><img src="partners/yahalom.png" alt="יהלום ביאר שמאי" width="431" height="171" loading="lazy" decoding="async"></div>
+        <span class="logo-name">יהלום ביאר שמאי</span>
+      </li>
+      <li>
+        <div class="logo-card"><img src="partners/jerusalem.png" alt="עיריית ירושלים" width="323" height="156" loading="lazy" decoding="async"></div>
+        <span class="logo-name">עיריית ירושלים</span>
+      </li>
+      <li>
+        <div class="logo-card"><img src="partners/welfare-ministry.png" alt="משרד העבודה, הרווחה והשירותים החברתיים" width="225" height="225" loading="lazy" decoding="async"></div>
+        <span class="logo-name">משרד העבודה והרווחה</span>
+      </li>
+      <li>
+        <div class="logo-card"><img src="partners/ort-israel.jpg" alt="אורט ישראל" width="225" height="225" loading="lazy" decoding="async"></div>
+        <span class="logo-name">אורט ישראל</span>
+      </li>
+      <li>
+        <div class="logo-card"><img src="partners/ort-arava.jpg" alt="אורט בית הערבה" width="200" height="128" loading="lazy" decoding="async"></div>
+        <span class="logo-name">אורט בית הערבה</span>
+      </li>
+      <li>
+        <div class="logo-card"><img src="partners/atid.jpg" alt="רשת עתיד" width="400" height="400" loading="lazy" decoding="async"></div>
+        <span class="logo-name">רשת עתיד</span>
+      </li>
+    </ul>
+  </div>
+</section>
 
 <section class="finale" aria-labelledby="h-finale">
   <div class="fsun" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#sun"/></svg></div>
