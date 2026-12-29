@@ -148,6 +148,16 @@ ul,ol{list-style:none}
 .logos li{flex:none;width:112px;height:72px;background:#fff;border-radius:14px;padding:10px;display:grid;place-items:center}
 .logos img{max-width:100%;max-height:52px;width:auto;height:auto;object-fit:contain}
 .finale .btn{background:var(--yellow);color:var(--ink)}
+/* רצועת הרכזים: תמונה, שם ובית ספר */
+.belt.people{margin-top:30px}
+.belt.people .belt-in{animation-duration:80s}
+.faces{display:flex;gap:14px;padding-inline-end:14px;list-style:none}
+.faces li{flex:none;width:150px;direction:rtl;text-align:center;line-height:1.25}
+.faces img{width:96px;height:96px;border-radius:50%;object-fit:cover;border:4px solid var(--yellow);margin:0 auto 8px;display:block}
+.faces b{display:block;font-weight:800;font-size:16px}
+.faces span{display:block;font-size:13px;opacity:.9}
+@media(prefers-reduced-motion:reduce){.faces{flex-wrap:wrap;justify-content:center;padding:0 var(--g)}.faces[aria-hidden]{display:none}}
+@media print{.faces{flex-wrap:wrap;justify-content:center}.faces[aria-hidden]{display:none}}
 footer{padding:34px var(--g) 44px;text-align:center;font-size:15px;color:var(--ink-2)}
 footer img{height:42px;width:auto;margin:0 auto 10px}
 footer a{color:inherit}
@@ -195,7 +205,7 @@ footer a{color:inherit}
     <div class="tag">סיכום שנה</div>
     <div class="year" role="img" aria-label="2026"><span style="--i:0">2</span><span class="sun" style="--i:1"><svg viewBox="0 0 100 100"><use href="#sun"/></svg></span><span style="--i:2">2</span><span style="--i:3">6</span></div>
     <h1>שנת ההתרחבות וביסוס מודל הופה</h1>
-    <p>שנת 2026 הייתה שנת מפנה בהתפתחות הופה. במהלך השנה הרחבנו את הפעילות בפריסה ארצית, גיבשנו את מודל העבודה המקצועי, העמקנו את השותפויות ופיתחנו תשתיות טכנולוגיות לקידום מוביליות חברתית בקרב בני נוער וצעירים.</p>
+    <p>שנת 2026 הייתה שנת מפנה בהתפתחות הופה: מעבר מתוכנית מקומית למודל חברתי טכנולוגי בפריסה ארצית. במהלך השנה הרחבנו את הפעילות, גיבשנו את מודל העבודה המקצועי, העמקנו את השותפויות ובנינו תשתית מקצועית, ארגונית וטכנולוגית המאפשרת צמיחה משמעותית בקידום מוביליות חברתית בקרב בני נוער וצעירים.</p>
   </div>
 </header>
 
@@ -213,6 +223,15 @@ footer a{color:inherit}
     <ul class="rows">
       <li class="rise"><h3>פריסה ארצית בחמשת המגזרים</h3><p>בחברה היהודית, הערבית, הבדואית, הדרוזית והחרדית, ממבואות חרמון בצפון ועד מצפה רמון בדרום.</p></li>
     </ul>
+    <h3 class="prog">המהלכים האסטרטגיים של השנה</h3>
+    <ol class="goals">
+      <li class="rise"><h3>השותפות עם משרד העבודה להטמעת מודל ליווי בוגרים בבתי הספר המקצועיים</h3></li>
+      <li class="rise"><h3>הרחבת הפעילות באמצעות השותפות עם רשת אמית</h3></li>
+      <li class="rise"><h3>הקמה ופיתוח של קהילות בוגרים בית ספריות וקבוצות וואטסאפ</h3></li>
+      <li class="rise"><h3>הרחבת שיתופי הפעולה עם משרדי ממשלה, צה״ל, מכינות, מרכזי ריאן וארגונים חברתיים</h3></li>
+      <li class="rise"><h3>העמקת הפעילות בחברה הערבית באמצעות רכזת ייעודית, הנגשת מידע בערבית ופיתוח שותפויות מקומיות</h3></li>
+      <li class="rise"><h3>בניית תשתית טכנולוגית וארגונית שתאפשר הרחבה ארצית של מודל הופה</h3></li>
+    </ol>
   </div>
 </div></section>
 
@@ -220,7 +239,7 @@ footer a{color:inherit}
   <div class="ch-head"><h2 id="c2">ליווי צעירים וחיבור להזדמנויות</h2></div>
   <div class="ch-body">
     <h3 class="prog">ממיפוי צרכים לחיבור להזדמנויות</h3>
-    <p class="prog-sub">בספטמבר 2026 החל תהליך הטמעת מערכת ליווי הבוגרים של הופה. כבר בחודשי הפעילות הראשונים ניתן לראות את היקף הצרכים ואת יכולת המערך לחבר צעירים להזדמנויות.</p>
+    <p class="prog-sub">בספטמבר 2026 החל תהליך הטמעת מערכת ליווי הבוגרים של הופה. כבר בחודשי הפעילות הראשונים ניתן לראות את היקף הצרכים ואת יכולת המערך לחבר צעירים להזדמנויות. הנתונים משקפים את חודשי הפעילות הראשונים מאז תחילת הטמעת המערכת, ולא שנת פעילות מלאה.</p>
     <div class="nums three rise">
       <div class="n"><b class="count">396</b><span class="t">בוגרים השתתפו במיפוי צרכים אישי</span></div>
       <div class="n p"><b class="count">301</b><span class="t">בוגרים פנו לקבלת סיוע מאז נובמבר</span></div>
@@ -350,6 +369,17 @@ footer a{color:inherit}
   </div>
 </div></section>
 
+<section class="ch blush" aria-labelledby="c8"><svg class="bunting" aria-hidden="true"><rect width="100%" height="44" fill="url(#flags)"/></svg><div class="ch-in">
+  <div class="ch-head"><h2 id="c8">מהלכים שהתחלנו לקדם לקראת 2027</h2></div>
+  <ol class="goals ch-body">
+    <li><h3>פיילוט להרחבת הפעילות בצפון</h3></li>
+    <li><h3>פיתוח מערך מומחים מתנדבים לליווי בוגרים בתחומי השירות הצבאי, ההשכלה והתעסוקה</h3></li>
+    <li><h3>הרחבת שיתופי הפעולה עם מעסיקים ויצירת הזדמנויות תעסוקה</h3></li>
+    <li><h3>פיתוח מסלולי המשך ללימודי י״ג–י״ד</h3></li>
+    <li><h3>הרחבת הנגישות הדיגיטלית למענים עבור צעירים נוספים</h3></li>
+  </ol>
+</div></section>
+
 <section class="ch white" aria-labelledby="c7"><svg class="bunting" aria-hidden="true"><rect width="100%" height="44" fill="url(#flags)"/></svg><div class="ch-in">
   <div class="ch-head"><h2 id="c7">יעדים אסטרטגיים לשנת 2027</h2></div>
   <ol class="goals ch-body">
@@ -416,6 +446,50 @@ footer a{color:inherit}
       <li><img src="/2026/photos/partners/amal.png" alt=""></li>
       <li><img src="/2026/photos/partners/dror.png" alt=""></li>
       <li><img src="/2026/photos/partners/nachalim.png" alt=""></li>
+    </ul>
+  </div></div>
+  <p class="thanks" style="margin-top:10px">תודה לקהילת הרכזים שלנו, הלב של המודל שלנו</p>
+  <p>ולמנהלי בתי הספר ורכזי הופה, שעושים עבודת חינוך יומיומית ונמצאים שם עבור התלמידים והבוגרים.</p>
+  <div class="belt people" tabindex="0" role="group" aria-label="קהילת הרכזים שלנו"><div class="belt-in">
+    <ul class="faces">
+      <li><img src="/2026/photos/rakazim/rakaz-0.jpg" alt="מוניק איפרח ממן" width="96" height="96" loading="lazy"><b>מוניק איפרח ממן</b><span>עמל רמת דוד</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-1.jpg" alt="אביחי חריר" width="96" height="96" loading="lazy"><b>אביחי חריר</b><span>עתיד שמיים קריית מוצקין</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-2.jpg" alt="זהור אלעוברה" width="96" height="96" loading="lazy"><b>זהור אלעוברה</b><span>עמל טכנולוגי רהט</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-3.jpg" alt="טליה ברנע" width="96" height="96" loading="lazy"><b>טליה ברנע</b><span>תיכון שיח' דנון עמקה</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-4.jpg" alt="מור" width="96" height="96" loading="lazy"><b>מור</b><span>עמל רמת דוד</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-5.jpg" alt="לי ארנן" width="96" height="96" loading="lazy"><b>לי ארנן</b><span>התיכון החברתי תל אביב-יפו</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-6.jpg" alt="טלי יונה" width="96" height="96" loading="lazy"><b>טלי יונה</b><span>אורט צור ברק</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-7.jpg" alt="מריה דיאב" width="96" height="96" loading="lazy"><b>מריה דיאב</b><span>אורט כרמל חיפה</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-8.jpg" alt="סאמר מיעארי" width="96" height="96" loading="lazy"><b>סאמר מיעארי</b><span>טכנולוגי אלאמאני סחנין</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-9.jpg" alt="היאם אזברגה" width="96" height="96" loading="lazy"><b>היאם אזברגה</b><span>דרור נווה מדבר</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-10.jpg" alt="ריקי מסס" width="96" height="96" loading="lazy"><b>ריקי מסס</b><span>יוצר עמל טכנולוגי אשדוד</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-11.jpg" alt="עלי עותמאן" width="96" height="96" loading="lazy"><b>עלי עותמאן</b><span>עתיד אבדאע ביר אלמכסור</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-12.jpg" alt="טוהר מרסדס כהן" width="96" height="96" loading="lazy"><b>טוהר מרסדס כהן</b><span>אורט מרום עכו</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-13.jpg" alt="ראניה חגו" width="96" height="96" loading="lazy"><b>ראניה חגו</b><span>טכנולוגי לקייה</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-14.jpg" alt="לבנה גיל בן חמו" width="96" height="96" loading="lazy"><b>לבנה גיל בן חמו</b><span>עתיד יוצר מגשימים כרמיאל</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-15.jpg" alt="יעקב גרונספלד" width="96" height="96" loading="lazy"><b>יעקב גרונספלד</b><span>אורט בית הערבה</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-16.jpg" alt="מוחמד גזאל" width="96" height="96" loading="lazy"><b>מוחמד גזאל</b><span>טכנולוגי אלאמאני סחנין</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-17.jpg" alt="מלשה חנין" width="96" height="96" loading="lazy"><b>מלשה חנין</b><span>אורט כרמל חיפה</span></li>
+    </ul>
+    <ul class="faces" aria-hidden="true">
+      <li><img src="/2026/photos/rakazim/rakaz-0.jpg" alt="" width="96" height="96" loading="lazy"><b>מוניק איפרח ממן</b><span>עמל רמת דוד</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-1.jpg" alt="" width="96" height="96" loading="lazy"><b>אביחי חריר</b><span>עתיד שמיים קריית מוצקין</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-2.jpg" alt="" width="96" height="96" loading="lazy"><b>זהור אלעוברה</b><span>עמל טכנולוגי רהט</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-3.jpg" alt="" width="96" height="96" loading="lazy"><b>טליה ברנע</b><span>תיכון שיח' דנון עמקה</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-4.jpg" alt="" width="96" height="96" loading="lazy"><b>מור</b><span>עמל רמת דוד</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-5.jpg" alt="" width="96" height="96" loading="lazy"><b>לי ארנן</b><span>התיכון החברתי תל אביב-יפו</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-6.jpg" alt="" width="96" height="96" loading="lazy"><b>טלי יונה</b><span>אורט צור ברק</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-7.jpg" alt="" width="96" height="96" loading="lazy"><b>מריה דיאב</b><span>אורט כרמל חיפה</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-8.jpg" alt="" width="96" height="96" loading="lazy"><b>סאמר מיעארי</b><span>טכנולוגי אלאמאני סחנין</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-9.jpg" alt="" width="96" height="96" loading="lazy"><b>היאם אזברגה</b><span>דרור נווה מדבר</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-10.jpg" alt="" width="96" height="96" loading="lazy"><b>ריקי מסס</b><span>יוצר עמל טכנולוגי אשדוד</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-11.jpg" alt="" width="96" height="96" loading="lazy"><b>עלי עותמאן</b><span>עתיד אבדאע ביר אלמכסור</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-12.jpg" alt="" width="96" height="96" loading="lazy"><b>טוהר מרסדס כהן</b><span>אורט מרום עכו</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-13.jpg" alt="" width="96" height="96" loading="lazy"><b>ראניה חגו</b><span>טכנולוגי לקייה</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-14.jpg" alt="" width="96" height="96" loading="lazy"><b>לבנה גיל בן חמו</b><span>עתיד יוצר מגשימים כרמיאל</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-15.jpg" alt="" width="96" height="96" loading="lazy"><b>יעקב גרונספלד</b><span>אורט בית הערבה</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-16.jpg" alt="" width="96" height="96" loading="lazy"><b>מוחמד גזאל</b><span>טכנולוגי אלאמאני סחנין</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-17.jpg" alt="" width="96" height="96" loading="lazy"><b>מלשה חנין</b><span>אורט כרמל חיפה</span></li>
     </ul>
   </div></div>
   <a class="btn" href="https://hopa.org.il" target="_blank" rel="noopener">לאתר הופה</a>
