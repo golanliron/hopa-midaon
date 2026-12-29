@@ -86,7 +86,8 @@ ul,ol{list-style:none}
 .nums.three .n{padding-inline:clamp(10px,1.3vw,16px)}
 @media(min-width:700px){.nums.wide{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .n b[dir=ltr]{text-align:right}
-@media(max-width:620px){.nums.three .n span.t{font-size:14px}}
+@media(max-width:620px){.nums.three{grid-template-columns:repeat(2,minmax(0,1fr))}.nums.three b{font-size:34px}.nums.three .n{padding-inline:16px}.nums.three>.n:last-child:nth-child(odd){grid-column:1/-1}}
+@media(max-width:699px){.nums.wide>.n:last-child:nth-child(odd){grid-column:1/-1}.photo.side{max-width:none}.photo.side img{aspect-ratio:16/10;object-position:center 75%}}
 
 /* תרשים */
 .chart{background:#fff;border-radius:28px;padding:26px 22px;color:var(--ink)}
@@ -164,6 +165,13 @@ footer a{color:inherit}
 .yellow .prog{color:var(--ink)}
 .say.soft{background:#fff;color:var(--ink)}
 .say.soft b{color:var(--pink)}
+
+/* תמונות בתוך התוכן (29.12): כל תמונה ליד הטקסט שהיא שייכת אליו */
+.photo.wide img{aspect-ratio:16/9;object-fit:cover}
+.photo.side{margin-top:26px;max-width:420px}
+.photo.side img{aspect-ratio:4/3;object-fit:cover;object-position:center 60%}
+.rows>li.pic-row{display:block;border-top:0;padding:0 0 22px}
+.pic-row .photo img{object-position:center 78%}
 </style>
 <script>document.documentElement.className='js'</script>
 </head>
@@ -232,7 +240,6 @@ footer a{color:inherit}
       <div class="n"><b class="count">586</b><span class="t">תלמידים רשומים לקורס הכנה לצו ראשון, ב-12 בתי ספר</span></div>
       <div class="n y"><b class="count">25</b><span class="t">מתגייסים מבוגרי הופה בדרך דוד של צה״ל</span></div>
     </div>
-    <figure class="photo rise"><img src="/2026/photos/midaon3-choshen-panel.jpg" width="1400" height="1050" loading="lazy" alt="פאנל בוגרים בתיכון חושן: בוגרים יושבים במעגל מול תלמידי י״ב ומספרים על הדרך שלהם אחרי בית הספר"><figcaption>פאנל הבוגרים בתיכון חושן</figcaption></figure>
   </div>
 </div></section>
 
@@ -269,6 +276,7 @@ footer a{color:inherit}
     </ul>
     <h3 class="prog">ליווי בוגרים</h3>
     <p class="prog-sub">הליווי לא נגמר בסוף י״ב.</p>
+    <figure class="photo wide rise"><img src="/2026/photos/midaon3-choshen-panel.jpg" width="1400" height="1050" loading="lazy" alt="פאנל בוגרים בתיכון חושן: בוגרים יושבים במעגל מול תלמידי י״ב ומספרים על הדרך שלהם אחרי בית הספר"><figcaption>פאנל הבוגרים בתיכון חושן</figcaption></figure>
     <ul class="rows">
       <li class="rise"><h3>קהילות בוגרים בבתי הספר</h3><p>מפגשי בוגרים בחושן ובשיח. בחטוואת בירכא הבוגרים מתכננים יחד עם הצוות את יום הבוגרים.</p></li>
       <li class="rise"><h3>מלגה פלוס</h3><p>מנויים לבוגרים לשירות שמאתר עבורם מלגות לאורך השנה.</p></li>
@@ -285,7 +293,7 @@ footer a{color:inherit}
 </div></section>
 
 <section class="ch sand" aria-labelledby="c5"><svg class="bunting" aria-hidden="true"><rect width="100%" height="44" fill="url(#flags)"/></svg><div class="ch-in">
-  <div class="ch-head"><h2 id="c5">בניית תשתית מקצועית ארצית</h2></div>
+  <div class="ch-head"><h2 id="c5">בניית תשתית מקצועית ארצית</h2><figure class="photo side"><img src="/2026/photos/midaon3-kenes-choshen.jpg" width="1050" height="1400" loading="lazy" alt="מנהלים עוברים ליד הדוכן של תיכון חושן בכנס, עם החוברות הצהובות על השולחן"><figcaption>הדוכן של חושן בכנס המנהלים</figcaption></figure></div>
   <div class="ch-body">
     <div class="nums rise">
       <div class="n p"><small>יותר מ-</small><b class="count">70</b><span class="t">רכזים חברתיים של משרד העבודה בקהילת רכזי הבוגרים</span></div>
@@ -297,12 +305,9 @@ footer a{color:inherit}
       <li class="rise"><h3>שמונת רכיבי העבודה</h3><p>כל רכז ורכזת בחרו איפה להשקיע את השעות.</p></li>
       <li class="rise"><h3>כנס רכזי הבוגרים</h3><p>הכנס הראשון שנערך פנים אל פנים, בבני ברק.</p></li>
       <li class="rise"><h3>כנס המנהלים של משרד העבודה</h3><p>שני דוכנים, ושם חילקנו חוברת רעיונות לליווי בוגרים.</p></li>
+      <li class="rise pic-row"><figure class="photo wide"><img src="/2026/photos/midaon3-kenes-chovrot.jpg" width="1050" height="1400" loading="lazy" alt="החוברות הצהובות והשלט הוורוד על השולחן בכנס המנהלים"><figcaption>החוברות על השולחן בכנס</figcaption></figure></li>
       <li class="rise"><h3>הצוות גדל</h3><p>רכזת מענים ותוכניות, רכזת לחברה הערבית ומלגאים.</p></li>
     </ul>
-    <div class="duo rise">
-      <figure class="photo"><img src="/2026/photos/midaon3-kenes-choshen.jpg" width="1050" height="1400" loading="lazy" alt="מנהלים עוברים ליד הדוכן של תיכון חושן בכנס, עם החוברות הצהובות על השולחן"><figcaption>הדוכן של חושן בכנס המנהלים</figcaption></figure>
-      <figure class="photo"><img src="/2026/photos/midaon3-kenes-chovrot.jpg" width="1050" height="1400" loading="lazy" alt="החוברות הצהובות והשלט הוורוד על השולחן בכנס המנהלים"><figcaption>החוברות על השולחן בכנס</figcaption></figure>
-    </div>
   </div>
 </div></section>
 
