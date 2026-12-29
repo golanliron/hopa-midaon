@@ -129,8 +129,10 @@ ul,ol{list-style:none}
 .finale{position:relative;background:var(--pink);color:#fff;text-align:center;padding:120px var(--g) 90px}
 .finale h2{font-weight:900;font-size:clamp(44px,10vw,112px);line-height:1;letter-spacing:-.045em}
 .finale>p{font-size:clamp(18px,2.2vw,22px);max-width:38ch;margin:20px auto 0}
-.finale>p.special{font-family:'Frank Ruhl Libre',serif;font-weight:700;font-size:clamp(25px,3.7vw,38px);line-height:1.3;letter-spacing:0;max-width:36ch;text-wrap:balance;margin-top:34px}
-.finale>p.special b{font-weight:900;color:var(--yellow)}
+.thanks-card{background:var(--yellow);color:var(--ink);border-radius:30px;max-width:920px;margin:40px auto 0;padding:clamp(26px,4vw,44px) clamp(20px,4vw,48px);box-shadow:0 10px 0 var(--ink)}
+.thanks-card p.special{font-family:'Frank Ruhl Libre',serif;font-weight:700;font-size:clamp(24px,3.4vw,36px);line-height:1.3;max-width:34ch;margin:0 auto;text-wrap:balance}
+.thanks-card p.special+p.special{margin-top:22px;padding-top:22px;border-top:2px solid var(--ink)}
+.thanks-card p.special b{font-weight:900;color:var(--pink-deep)}
 .lead-logos{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin:36px auto 18px;padding:0;list-style:none}
 .lead-logos li{width:190px;height:116px;background:#fff;border-radius:18px;padding:16px;display:grid;place-items:center}
 .lead-logos img{max-width:100%;max-height:84px;width:auto;height:auto;object-fit:contain}
@@ -343,8 +345,10 @@ footer a{color:inherit}
   <h2 id="fin">השותפים שלנו לדרך</h2>
   <p class="thanks">תודה שאתם הולכים איתנו</p>
   <p>כל בוגר שמצא מלגה, כל תלמיד שלא נשר וכל בית ספר שהצטרף, קרו בזכות השותפים שלנו לדרך.</p>
-  <p class="special">תודה מיוחדת <b>לקרן ברלוביץ, לחברת מגה&nbsp;אור וליהלום ביאר שמאי</b> על שותפות אמיתית.</p>
-  <p class="special">ותודה <b>לאבי רואימי</b>, איש חינוך מיתולוגי ששבר את תקרת הזכוכית ולימד ומלמד אותנו שהכל אפשרי.</p>
+  <div class="thanks-card">
+    <p class="special">תודה מיוחדת <b>לקרן ברלוביץ, לחברת מגה&nbsp;אור וליהלום ביאר שמאי</b> על שותפות אמיתית.</p>
+    <p class="special">ותודה <b>לאבי רואימי</b>, איש חינוך מיתולוגי ששבר את תקרת הזכוכית ולימד ומלמד אותנו שהכל אפשרי.</p>
+  </div>
   <ul class="lead-logos" aria-label="תודה מיוחדת">
     <li><img src="/2026/photos/partners/berelowitz.png" alt="קרן ברלוביץ"></li>
     <li><img src="/2026/photos/partners/mega-or.png" alt="מגה אור"></li>
