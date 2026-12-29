@@ -151,11 +151,14 @@ ul,ol{list-style:none}
 /* רצועת הרכזים: תמונה, שם ובית ספר */
 .belt.people{margin-top:30px}
 .belt.people .belt-in{animation-duration:80s}
-.faces{display:flex;gap:14px;padding-inline-end:14px;list-style:none}
-.faces li{flex:none;width:150px;direction:rtl;text-align:center;line-height:1.25}
-.faces img{width:96px;height:96px;border-radius:50%;object-fit:cover;border:4px solid var(--yellow);margin:0 auto 8px;display:block}
-.faces b{display:block;font-weight:800;font-size:16px}
-.faces span{display:block;font-size:13px;opacity:.9}
+.faces{display:flex;gap:34px;padding-inline-end:34px;list-style:none}
+.faces li{flex:none;width:190px;direction:rtl;text-align:center;line-height:1.25}
+.faces img{width:150px;height:150px;border-radius:50%;object-fit:cover;border:4px solid #fff;outline:5px solid var(--yellow);outline-offset:0;margin:6px auto 14px;display:block}
+.faces li:nth-child(3n+2) img{outline-color:var(--ink)}
+.faces li:nth-child(3n) img{outline-color:#fff;border-color:var(--pink)}
+@media(max-width:620px){.faces{gap:20px;padding-inline-end:20px}.faces li{width:150px}.faces img{width:116px;height:116px}}
+.faces b{display:block;font-weight:800;font-size:20px}
+.faces span{display:block;font-size:15px;opacity:.9;margin-top:4px}
 @media(prefers-reduced-motion:reduce){.faces{flex-wrap:wrap;justify-content:center;padding:0 var(--g)}.faces[aria-hidden]{display:none}}
 @media print{.faces{flex-wrap:wrap;justify-content:center}.faces[aria-hidden]{display:none}}
 footer{padding:34px var(--g) 44px;text-align:center;font-size:15px;color:var(--ink-2)}
