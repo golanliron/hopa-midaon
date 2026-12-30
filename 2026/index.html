@@ -9,6 +9,8 @@
 <meta property="og:description" content="30 בתי ספר, כ-3,700 בוגרים ויותר מ-1,100 מענים. סיכום השנה של הופה.">
 <meta property="og:image" content="https://midaon.hopa.org.il/2026/photos/midaon3-choshen-panel.jpg">
 <meta name="theme-color" content="#FFF200">
+<link rel="alternate" hreflang="he" href="https://midaon.hopa.org.il/2026">
+<link rel="alternate" hreflang="en" href="https://midaon.hopa.org.il/2026/en">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800;900&family=Frank+Ruhl+Libre:wght@700;900&display=swap" rel="stylesheet">
@@ -28,6 +30,9 @@ ul,ol{list-style:none}
 /* פתיחה */
 .hero{position:relative;min-height:100svh;background:var(--yellow);overflow:hidden;display:flex;flex-direction:column;padding:22px var(--g) 90px}
 .hero>a img{height:48px;width:auto}
+.lang{position:absolute;top:28px;left:var(--g);z-index:4;font-weight:800;font-size:16px;line-height:1;text-decoration:none;border-radius:99px;padding:11px 22px;background:var(--ink);color:#fff}
+.lang:hover{background:var(--pink-deep)}
+@media print{.lang{display:none}}
 .hero-in{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;position:relative;z-index:2}
 .tag{background:var(--pink);color:#fff;font-weight:800;border-radius:99px;padding:8px 22px;font-size:clamp(16px,2.2vw,21px)}
 .year{display:flex;direction:ltr;font-weight:900;font-size:clamp(104px,30vw,400px);line-height:.95;letter-spacing:-.06em;margin-top:14px}
@@ -203,6 +208,7 @@ footer a{color:inherit}
 </defs></svg>
 
 <header class="hero">
+  <a class="lang" href="/2026/en" lang="en" dir="ltr">English</a>
   <a href="https://hopa.org.il" target="_blank" rel="noopener"><img src="/2026/hopa-logo.png" alt="הופה, לאתר העמותה"></a>
   <div class="hero-in">
     <div class="tag">סיכום שנה</div>

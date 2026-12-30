@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hopa · 2026 Year in Review</title>
+<meta name="description" content="Hopa's 2026 year in review: a year of expansion and of establishing the national model, from a local program to a national social and technological model.">
+<meta property="og:title" content="2026, a year of expansion and of establishing the national model">
+<meta property="og:description" content="30 schools, about 3,700 alumni and more than 1,100 services. Hopa's year in review.">
+<meta property="og:image" content="https://midaon.hopa.org.il/2026/photos/midaon3-choshen-panel.jpg">
+<meta name="theme-color" content="#FFF200">
+<link rel="alternate" hreflang="he" href="https://midaon.hopa.org.il/2026">
+<link rel="alternate" hreflang="en" href="https://midaon.hopa.org.il/2026/en">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800;900&family=Frank+Ruhl+Libre:wght@700;900&display=swap" rel="stylesheet">
+<style>
+
+:root{--yellow:#FFF200;--pink:#E8348A;--pink-deep:#C2185B;--blush:#FDEAF3;--ink:#231F20;--ink-2:#4A4446;--sand:#FFFBE0;--g:20px}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Rubik,"Segoe UI",system-ui,sans-serif;background:#fff;color:var(--ink);font-size:17.5px;line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+h1,h2,h3,p,ul,ol,figure,blockquote{margin:0;padding:0}
+ul,ol{list-style:none}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px}
+#confetti{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:50}
+
+
+.hero{position:relative;min-height:100svh;background:var(--yellow);overflow:hidden;display:flex;flex-direction:column;padding:22px var(--g) 90px}
+.hero>a img{height:48px;width:auto}
+.lang{position:absolute;top:28px;right:var(--g);z-index:4;font-weight:800;font-size:16px;line-height:1;text-decoration:none;border-radius:99px;padding:11px 22px;background:var(--ink);color:#fff}
+.lang:hover{background:var(--pink-deep)}
+@media print{.lang{display:none}}
+.hero-in{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;position:relative;z-index:2}
+.tag{background:var(--pink);color:#fff;font-weight:800;border-radius:99px;padding:8px 22px;font-size:clamp(16px,2.2vw,21px)}
+.year{display:flex;direction:ltr;font-weight:900;font-size:clamp(104px,30vw,400px);line-height:.95;letter-spacing:-.06em;margin-top:14px}
+.year span{display:inline-block;animation:drop .9s cubic-bezier(.3,1.5,.5,1) both;animation-delay:calc(var(--i)*.13s)}
+.year span:nth-child(even){color:var(--pink)}
+@keyframes drop{from{transform:translateY(-120%) rotate(-14deg);opacity:0}to{transform:none;opacity:1}}
+.year .sun{width:.72em;height:.95em;display:inline-grid;place-items:center}
+.sun svg{width:100%;height:auto}
+.rays{transform-origin:50px 50px;animation:spin 30s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero h1{max-width:20ch;text-wrap:balance;font-weight:900;font-size:clamp(34px,7vw,84px);line-height:1.05;letter-spacing:-.035em}
+.hero p{font-size:clamp(18px,2.3vw,24px);font-weight:500;max-width:62ch;margin-top:16px;text-wrap:balance}
+
+
+.bunting{display:block;position:absolute;top:-1px;inset-inline:0;width:100%;height:44px;z-index:3}
+
+
+.ch{position:relative;padding:104px var(--g) 84px}
+.ch-in{max-width:1160px;margin:0 auto;display:grid;gap:36px}
+.ch-head{position:relative}
+.num{display:block;font-weight:900;font-size:clamp(110px,24vw,230px);line-height:.8;letter-spacing:-.06em;color:var(--pink)}
+.ch h2{font-weight:900;font-size:clamp(33px,5.4vw,54px);line-height:1.05;letter-spacing:-.03em;margin-top:18px}
+.sub{font-size:clamp(18px,2vw,21px);font-weight:500;margin-top:12px;max-width:34ch}
+@media(min-width:960px){.ch-in{grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:64px}.ch-head{align-self:start;position:sticky;top:70px}}
+.ch-body{display:grid;gap:26px;min-width:0}
+.white{background:#fff}.blush{background:var(--blush)}.sand{background:var(--sand)}
+.yellow{background:var(--yellow)}
+.pink{background:var(--pink);color:#fff}
+.pink .num{color:var(--yellow)}
+.yellow .num{color:var(--ink)}
+
+
+.prog{font-weight:900;font-size:clamp(28px,4vw,38px);line-height:1.1;letter-spacing:-.025em;color:var(--pink-deep)}
+.prog:not(:first-child){margin-top:44px}
+.prog-sub{font-size:19px;font-weight:500;margin-top:-14px}
+
+
+.rows{display:grid}
+.rows>li{padding:18px 0;border-top:3px solid var(--ink)}
+.pink .rows>li{border-color:rgba(255,255,255,.55)}
+.rows h3{font-weight:800;font-size:22px;line-height:1.25;letter-spacing:-.01em}
+.rows p{margin-top:5px;max-width:56ch;color:var(--ink-2)}
+.pink .rows p{color:#fff}
+.yellow .rows p{color:var(--ink)}
+@media(min-width:700px){.rows>li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:24px}.rows p{margin-top:1px}}
+
+
+.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.n{border-radius:20px;padding:14px 16px;background:#fff;color:var(--ink)}
+.n.y{background:var(--yellow)}.n.k{background:var(--ink);color:#fff}.n.p{background:var(--pink);color:#fff}
+.n small{display:block;font-weight:700;font-size:14px;line-height:1.2;min-height:1.2em}
+.n b{display:block;font-weight:900;font-size:clamp(32px,4vw,46px);line-height:1;letter-spacing:-.05em;font-variant-numeric:tabular-nums}
+.n span.t{display:block;margin-top:5px;font-weight:600;font-size:15px;line-height:1.35}
+.nums.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.nums.three b{font-size:clamp(25px,3.6vw,42px)}
+.nums.three .n{padding-inline:clamp(10px,1.3vw,16px)}
+@media(min-width:700px){.nums.wide{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.n b[dir=ltr]{text-align:left}
+@media(max-width:620px){.nums.three{grid-template-columns:repeat(2,minmax(0,1fr))}.nums.three b{font-size:34px}.nums.three .n{padding-inline:16px}.nums.three>.n:last-child:nth-child(odd){grid-column:1/-1}}
+@media(max-width:699px){.nums.wide>.n:last-child:nth-child(odd){grid-column:1/-1}.photo.side{max-width:none}.photo.side img{aspect-ratio:16/10;object-position:center 75%}}
+
+
+.chart{background:#fff;border-radius:28px;padding:26px 22px;color:var(--ink)}
+.chart h3{font-weight:900;font-size:clamp(23px,3vw,29px);line-height:1.15;letter-spacing:-.02em}
+.chart .note{color:var(--ink-2);margin-top:6px;font-size:16px}
+.bars{display:grid;gap:16px;margin-top:20px}
+.bar-l{display:flex;justify-content:space-between;align-items:baseline;gap:14px;font-weight:600;font-size:16.5px;line-height:1.35}
+.bar-l b{font-weight:900;font-size:26px;letter-spacing:-.03em;flex:none}
+.track{height:16px;border-radius:16px;background:#F1ECEE;margin-top:5px;overflow:hidden}
+.track i{display:block;height:100%;width:var(--w);border-radius:16px;background:var(--pink);transform-origin:left;transition:transform 1.4s cubic-bezier(.3,0,.2,1)}
+.gap .track i{background:var(--ink)}
+.js .chart:not(.in) .track i{transform:scaleX(0)}
+
+
+.lights{display:grid;gap:12px}
+.lights li{display:flex;gap:16px;align-items:center;background:#fff;border-radius:22px;padding:16px 18px}
+.lights i{flex:none;width:52px;height:52px;border-radius:50%}
+.lights b{display:block;font-weight:800;font-size:20px;line-height:1.3}
+
+
+.photo{border-radius:26px;overflow:hidden;background:#fff}
+.photo img{width:100%;height:auto}
+.photo figcaption{padding:11px 16px 14px;font-size:15px;color:var(--ink-2)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+.duo img{aspect-ratio:3/4;object-fit:cover}
+
+.say{background:var(--ink);color:#fff;border-radius:28px;padding:26px 24px}
+.say b{font-weight:900;font-size:62px;line-height:1;color:var(--yellow);letter-spacing:-.04em}
+.say blockquote{font-weight:800;font-size:clamp(23px,3vw,30px);line-height:1.35;margin-top:14px}
+.btn{display:inline-block;font-weight:800;font-size:18px;text-decoration:none;border-radius:99px;padding:14px 30px;background:var(--ink);color:#fff}
+.btn:hover{background:var(--pink-deep)}
+
+.goals{display:grid;gap:0 40px;counter-reset:g}
+@media(min-width:760px){.goals{grid-template-columns:1fr 1fr}}
+.goals li{border-top:3px solid var(--ink);padding:16px 0}
+.goals h3{font-weight:800;font-size:20px;line-height:1.3}
+.goals p{color:var(--ink-2);margin-top:3px}
+
+
+.finale{position:relative;background:var(--pink);color:#fff;text-align:center;padding:120px var(--g) 90px}
+.finale h2{font-weight:900;font-size:clamp(44px,10vw,112px);line-height:1;letter-spacing:-.045em}
+.finale>p{font-size:clamp(18px,2.2vw,22px);max-width:38ch;margin:20px auto 0}
+.thanks-card{background:var(--yellow);color:var(--ink);border-radius:30px;max-width:920px;margin:40px auto 0;padding:clamp(26px,4vw,44px) clamp(20px,4vw,48px);box-shadow:0 10px 0 var(--ink)}
+.thanks-card p.special{font-family:'Frank Ruhl Libre',serif;font-weight:700;font-size:clamp(24px,3.4vw,36px);line-height:1.3;max-width:34ch;margin:0 auto;text-wrap:balance}
+.thanks-card p.special+p.special{margin-top:22px;padding-top:22px;border-top:2px solid var(--ink)}
+.thanks-card p.special b{font-weight:900;color:var(--pink-deep)}
+.lead-logos{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin:36px auto 18px;padding:0;list-style:none}
+.lead-logos li{width:190px;height:116px;background:#fff;border-radius:18px;padding:16px;display:grid;place-items:center}
+.lead-logos img{max-width:100%;max-height:84px;width:auto;height:auto;object-fit:contain}
+@media(max-width:520px){.lead-logos li{width:132px;height:86px;padding:12px}.lead-logos img{max-height:60px}}
+.finale>p.thanks{font-weight:900;font-size:clamp(24px,3.4vw,36px);line-height:1.15;letter-spacing:-.02em}
+
+.belt{direction:ltr;overflow:hidden;margin:0 calc(var(--g)*-1) 40px}
+.belt-in{display:flex;width:max-content;animation:belt 60s linear infinite}
+.belt:hover .belt-in,.belt:focus .belt-in,.belt:active .belt-in{animation-play-state:paused}
+@keyframes belt{to{transform:translateX(-50%)}}
+.logos{display:flex;gap:10px;padding-inline-end:10px}
+.logos li{flex:none;width:112px;height:72px;background:#fff;border-radius:14px;padding:10px;display:grid;place-items:center}
+.logos img{max-width:100%;max-height:52px;width:auto;height:auto;object-fit:contain}
+.finale .btn{background:var(--yellow);color:var(--ink)}
+
+.belt.people{margin-top:30px}
+.belt.people .belt-in{animation-duration:80s}
+.faces{display:flex;gap:34px;padding-inline-end:34px;list-style:none}
+.faces li{flex:none;width:190px;direction:ltr;text-align:center;line-height:1.25}
+.faces img{width:150px;height:150px;border-radius:50%;object-fit:cover;border:4px solid #fff;outline:5px solid var(--yellow);outline-offset:0;margin:6px auto 14px;display:block}
+.faces li:nth-child(3n+2) img{outline-color:var(--ink)}
+.faces li:nth-child(3n) img{outline-color:#fff;border-color:var(--pink)}
+@media(max-width:620px){.faces{gap:20px;padding-inline-end:20px}.faces li{width:150px}.faces img{width:116px;height:116px}}
+.faces b{display:block;font-weight:800;font-size:20px}
+.faces span{display:block;font-size:15px;opacity:.9;margin-top:4px}
+@media(prefers-reduced-motion:reduce){.faces{flex-wrap:wrap;justify-content:center;padding:0 var(--g)}.faces[aria-hidden]{display:none}}
+@media print{.faces{flex-wrap:wrap;justify-content:center}.faces[aria-hidden]{display:none}}
+footer{padding:34px var(--g) 44px;text-align:center;font-size:15px;color:var(--ink-2)}
+footer img{height:42px;width:auto;margin:0 auto 10px}
+footer a{color:inherit}
+
+.js .rise{opacity:0;transform:translateY(34px);transition:opacity .6s,transform .8s cubic-bezier(.2,1.2,.4,1)}
+.js .rise.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.belt-in{width:auto;animation:none!important}.logos{flex-wrap:wrap;justify-content:center;padding:0 var(--g)}.logos[aria-hidden]{display:none}*,*::before,*::after{animation:none!important;transition:none!important}.js .rise{opacity:1;transform:none}.js .chart:not(.in) .track i{transform:none}}
+@media print{.belt-in{width:auto;animation:none!important}.logos{flex-wrap:wrap;justify-content:center;padding:0 var(--g)}.logos[aria-hidden]{display:none}.js .rise{opacity:1!important;transform:none!important}.js .chart .track i{transform:none!important}.hero{min-height:auto}.ch-head{position:static!important}#confetti{display:none}}
+
+
+.n.b{background:var(--blush);color:var(--ink)}
+.white .n:not(.y):not(.k):not(.p):not(.b){background:var(--blush)}
+.sand .n:not(.y):not(.k):not(.p):not(.b){background:#fff}
+.white .lights li{background:var(--sand)}
+.yellow .prog{color:var(--ink)}
+.pink .prog{color:#fff}
+.say.soft{background:#fff;color:var(--ink)}
+.say.soft b{color:var(--pink)}
+
+
+.photo.wide img{aspect-ratio:16/9;object-fit:cover}
+.photo.side{margin-top:26px;max-width:420px}
+.photo.side img{aspect-ratio:4/3;object-fit:cover;object-position:center 60%}
+.rows>li.pic-row{display:block;border-top:0;padding:0 0 22px}
+.pic-row .photo img{object-position:center 78%}
+</style>
+<script>document.documentElement.className='js'</script>
+</head>
+<body>
+<canvas id="confetti" aria-hidden="true"></canvas>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <pattern id="flags" width="132" height="44" patternUnits="userSpaceOnUse">
+    <path d="M0 2H132" stroke="#231F20" stroke-width="3"/>
+    <path d="M6 3h32L22 38z" fill="#E8348A"/><path d="M50 3h32L66 38z" fill="#FFF200" stroke="#231F20" stroke-width="2"/><path d="M94 3h32L110 38z" fill="#231F20"/>
+  </pattern>
+  <g id="sun"><g class="rays" fill="#E8348A">
+    <rect x="46" y="0" width="8" height="19" rx="4"/><rect x="46" y="81" width="8" height="19" rx="4"/><rect x="0" y="46" width="19" height="8" rx="4"/><rect x="81" y="46" width="19" height="8" rx="4"/>
+    <g transform="rotate(45 50 50)"><rect x="46" y="0" width="8" height="19" rx="4"/><rect x="46" y="81" width="8" height="19" rx="4"/><rect x="0" y="46" width="19" height="8" rx="4"/><rect x="81" y="46" width="19" height="8" rx="4"/></g></g>
+    <circle cx="50" cy="50" r="19" fill="none" stroke="#E8348A" stroke-width="9"/></g>
+</defs></svg>
+
+<header class="hero">
+  <a class="lang" href="/2026" lang="he" dir="rtl">עברית</a>
+  <a href="https://hopa.org.il" target="_blank" rel="noopener"><img src="/2026/hopa-logo.png" alt="Hopa, to the organization's website"></a>
+  <div class="hero-in">
+    <div class="tag">Year in Review</div>
+    <div class="year" role="img" aria-label="2026"><span style="--i:0">2</span><span class="sun" style="--i:1"><svg viewBox="0 0 100 100"><use href="#sun"/></svg></span><span style="--i:2">2</span><span style="--i:3">6</span></div>
+    <h1>A year of expansion and of establishing the Hopa model</h1>
+    <p>A turning point in Hopa's development: from a local program to a social and technological model with national reach, with the professional, organizational and technological infrastructure that enables significant growth.</p>
+  </div>
+</header>
+
+<main>
+<section class="ch white" data-party aria-labelledby="c1"><svg class="bunting" aria-hidden="true"><rect width="100%" height="44" fill="url(#flags)"/></svg><div class="ch-in">
+  <div class="ch-head"><h2 id="c1">Expanding our activity and national reach</h2><p class="sub">From 6 schools to 30, with more schools now being onboarded.</p></div>
+  <div class="ch-body">
+    <div class="nums wide rise">
+      <div class="n k"><small>From</small><b class="count">6</b><span class="t">schools</span></div>
+      <div class="n y"><small>To</small><b class="count">30</b><span class="t">schools</span></div>
+      <div class="n"><small>About</small><b class="count">3,700</b><span class="t">alumni in the program</span></div>
+      <div class="n p"><small></small><b class="count">25</b><span class="t">Ministry of Labor pioneer schools in the alumni program</span></div>
+      <div class="n y"><small>Now joining</small><b class="count">8</b><span class="t">AMIT network schools in the alumni track</span></div>
+    </div>
+    <ul class="rows">
+      <li class="rise"><h3>Nationwide, across five sectors</h3><p>In Jewish, Arab, Bedouin, Druze and Haredi society, from Mevo'ot Hermon in the north to Mitzpe Ramon in the south.</p></li>
+    </ul>
+    <h3 class="prog">The year's strategic moves</h3>
+    <ol class="goals">
+      <li class="rise"><h3>The partnership with the Ministry of Labor to embed an alumni support model in vocational schools</h3></li>
+      <li class="rise"><h3>Expanding our activity through the partnership with the AMIT network</h3></li>
+      <li class="rise"><h3>Establishing and developing school alumni communities and WhatsApp groups</h3></li>
+      <li class="rise"><h3>Broader cooperation with government ministries, the IDF, pre-army academies, Rayan centers and social organizations</h3></li>
+      <li class="rise"><h3>Deepening our work in Arab society through a dedicated coordinator, information in Arabic and local partnerships</h3></li>
+      <li class="rise"><h3>Building the technological and organizational infrastructure for expanding the Hopa model nationwide</h3></li>
+    </ol>
+  </div>
+</div></section>
+
+<section class="ch blush" aria-labelledby="c2"><svg class="bunting" aria-hidden="true"><rect width="100%" height="44" fill="url(#flags)"/></svg><div class="ch-in">
+  <div class="ch-head"><h2 id="c2">Supporting young people and connecting them to opportunities</h2></div>
+  <div class="ch-body">
+    <h3 class="prog">From mapping needs to connecting to opportunities</h3>
+    <p class="prog-sub">In September 2026 we began implementing Hopa's alumni support system. Already in the first months of activity, the scale of the needs and the system's ability to connect young people to opportunities are clear. The figures reflect the period since implementation began, not a full year of activity.</p>
+    <div class="nums three rise">
+      <div class="n"><b class="count">396</b><span class="t">alumni took part in a personal needs mapping</span></div>
+      <div class="n p"><b class="count">301</b><span class="t">alumni have asked for assistance since November</span></div>
+      <div class="n y"><b class="count">342</b><span class="t">requests handled and closed in the past two months</span><span class="t" style="font-weight:400;font-size:13px;opacity:.85">alumni who were connected to programs and opportunities and enrolled in services that promote social mobility</span></div>
+    </div>
+    <div class="chart rise">
+      <h3>The areas of assistance alumni ask for most</h3><p class="note">By number of requests</p>
+      <div class="bars">
+        <div><div class="bar-l"><span>Employment</span><b>110</b></div><div class="track"><i style="--w:100%"></i></div></div>
+        <div><div class="bar-l"><span>Scholarships</span><b>62</b></div><div class="track"><i style="--w:56.4%"></i></div></div>
+        <div><div class="bar-l"><span>Academic guidance</span><b>58</b></div><div class="track"><i style="--w:52.7%"></i></div></div>
+        <div><div class="bar-l"><span>Matriculation exams</span><b>58</b></div><div class="track"><i style="--w:52.7%"></i></div></div>
+        <div><div class="bar-l"><span>Vocational training</span><b>55</b></div><div class="track"><i style="--w:50%"></i></div></div>
+        <div><div class="bar-l"><span>Military service</span><b>35</b></div><div class="track"><i style="--w:31.8%"></i></div></div>
+      </div>
+    </div>
+    <h3 class="prog">Achievements and results in the field</h3>
+    <div class="nums rise">
+      <div class="n p"><b class="count">62</b><span class="t">young people from Tur'an joined the Rayan center. 16 of them are in certified vocational training, and 6 are already working</span></div>
+      <div class="n"><b class="count">50</b><span class="t">laptops for students who started the academic year without a computer</span></div>
+      <div class="n"><b class="count">586</b><span class="t">students enrolled in a preparation course for the first IDF call-up, in 12 schools</span></div>
+      <div class="n y"><b class="count">25</b><span class="t">Hopa alumni enlisting through the IDF's Derech David track</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="ch yellow" aria-labelledby="c3"><svg class="bunting" aria-hidden="true"><rect width="100%" height="44" fill="url(#flags)"/></svg><div class="ch-in">
+  <div class="ch-head"><h2 id="c3">Shaping and embedding the Hopa method</h2></div>
+  <div class="ch-body">
+    <h3 class="prog">The three support tracks</h3>
+    <div class="nums three rise">
+      <div class="n p"><small>Full track</small><b dir="ltr">14–26</b><span class="t">Ages 14 to 26</span></div>
+      <div class="n"><small>Alumni track</small><b dir="ltr">18–26</b><span class="t">Ages 18 to 26</span></div>
+      <div class="n b"><small>School track</small><b dir="ltr">14–18</b><span class="t">Ages 14 to 18</span></div>
+    </div>
+    <ul class="rows">
+      <li class="rise"><h3>The model's four core components</h3><p>The success coordinator, the digital system, the SOS fund and the training program.</p></li>
+      <li class="rise"><h3>Establishing an organizational and economic operating model</h3><p>The school principal, a success coordinator, a knowledge and digital headquarters and a network of experts. An efficient operating model that enables growth and meaningful results relative to the resources invested.</p></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="ch white" aria-labelledby="c4"><svg class="bunting" aria-hidden="true"><rect width="100%" height="44" fill="url(#flags)"/></svg><div class="ch-in">
+  <div class="ch-head"><h2 id="c4">Our main areas of activity</h2></div>
+  <div class="ch-body">
+    <h3 class="prog">Early identification and dropout prevention</h3>
+    <p class="prog-sub">The radar and traffic light model:</p>
+    <ul class="lights">
+      <li class="rise"><i style="background:#2E9E54"></i><div><b>Green</b>Routine and monitoring.</div></li>
+      <li class="rise"><i style="background:#F59A1B"></i><div><b>Orange</b>A first signal, with a response within 24 to 48 hours.</div></li>
+      <li class="rise"><i style="background:#DE3730"></i><div><b>Red</b>A crisis, handled urgently.</div></li>
+    </ul>
+    <ul class="rows">
+      <li class="rise"><h3>Personal intervention plans</h3><p>Homeroom teachers report attendance, the system identifies the students in red, and a work plan is built for each of them.</p></li>
+      <li class="rise"><h3>The SOS fund for removing barriers</h3><p>A flexible budget at the school principal's discretion, for urgent cases with no available solution in the community.</p></li>
+      <li class="rise"><h3>Matching services in the community</h3><p>The coordinator connects the student with the rights, services and programs available in the community.</p></li>
+    </ul>
+    <h3 class="prog">Building continuous support after high school</h3>
+    <p class="prog-sub">Support does not end when 12th grade does.</p>
+    <figure class="photo wide rise"><img src="/2026/photos/midaon3-choshen-panel.jpg" width="1400" height="1050" loading="lazy" alt="An alumni panel at Choshen High School: alumni sit in a circle facing 12th grade students and talk about their path after school"><figcaption>The alumni panel at Choshen High School</figcaption></figure>
+    <ul class="rows">
+      <li class="rise"><h3>Developing alumni communities</h3><p>Alumni gatherings at Choshen and Siach high schools.</p></li>
+      <li class="rise"><h3>Strengthening the bond between the school and its alumni</h3><p>At Khatawat High School in Yarka, alumni plan the alumni day together with the staff.</p></li>
+      <li class="rise"><h3>Access to scholarships and education opportunities</h3><p>Milga Plus: subscriptions for alumni to a service that finds scholarships for them throughout the year.</p></li>
+      <li class="rise"><h3>Partnerships for advancing next step pathways</h3><p>Netivim, by the Shashua Foundation: a personal guidance and planning program for alumni at Choshen High School.</p></li>
+    </ul>
+    <h3 class="prog">Preparing for and integrating into meaningful service</h3>
+    <ul class="rows">
+      <li class="rise"><h3>Cooperation with the Ministry of Defense's Social and Security Division</h3><p>Joint work with the schools.</p></li>
+      <li class="rise"><h3>“Meeting, Talking Belonging”</h3><p>For 10th grade classes, at no cost.</p></li>
+      <li class="rise"><h3>Preparation for the first IDF call-up</h3><p>A preparation course in 12 schools.</p></li>
+      <li class="rise"><h3>Partnerships with pre-army academies</h3><p>The Echad Mishelanu academy: mapping the attitudes of school staff.</p></li>
+      <li class="rise"><h3>Introductions to pre-army academies</h3><p>A webinar on November 25 in which academies presented themselves to school staff, and a day of academy visits by ORT Beit HaArava.</p></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="ch sand" aria-labelledby="c5"><svg class="bunting" aria-hidden="true"><rect width="100%" height="44" fill="url(#flags)"/></svg><div class="ch-in">
+  <div class="ch-head"><h2 id="c5">Building professional and organizational infrastructure</h2><figure class="photo side"><img src="/2026/photos/midaon3-kenes-choshen.jpg" width="1050" height="1400" loading="lazy" alt="Principals passing the Choshen High School booth at the conference, with the yellow booklets on the table"><figcaption>The Choshen booth at the principals' conference</figcaption></figure></div>
+  <div class="ch-body">
+    <div class="nums rise">
+      <div class="n p"><small>More than</small><b class="count">70</b><span class="t">Ministry of Labor social coordinators in the alumni coordinators' community</span></div>
+      <div class="n"><small></small><b class="count">4</b><span class="t">training sessions: three on Zoom and one conference in person</span></div>
+    </div>
+    <ul class="rows">
+      <li class="rise"><h3>Establishing a national coordinators' community</h3><p>The alumni coordinators' community has a permanent home on the Hopa website.</p></li>
+      <li class="rise"><h3>Training and professional development</h3><p>The alumni coordinators' conference: the first to be held in person, in Bnei Brak.</p></li>
+    </ul>
+    <h3 class="prog">Evaluating the quality of the training</h3>
+    <div class="say soft rise"><b>90%</b><p>of the coordinators who answered the feedback survey rated the training sessions 4 or 5 out of 5. Feedback score: 4.4 to 4.6.</p><blockquote>“I really feel a leap forward from last year.”</blockquote></div>
+    <ul class="rows">
+      <li class="rise"><h3>Developing professional tools for coordinators</h3><p>The eight work components: each coordinator chose where to invest their hours.</p></li>
+      <li class="rise"><h3>Strengthening the partnership with school principals</h3><p>Two booths at the Ministry of Labor principals' conference, where we handed out a booklet of ideas for supporting alumni.</p></li>
+      <li class="rise"><h3>Expanding the Hopa team</h3><p>A services and programs coordinator, a coordinator for Arab society, and scholarship fellows.</p></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="ch pink" data-party aria-labelledby="c6"><svg class="bunting" aria-hidden="true"><rect width="100%" height="44" fill="url(#flags)"/></svg><div class="ch-in">
+  <div class="ch-head"><h2 id="c6">Developing technological and digital infrastructure</h2></div>
+  <div class="ch-body">
+    <div class="chart rise">
+      <h3>Expanding the national database of services</h3><p class="note">Services and programs</p>
+      <div class="bars">
+        <div class="gap"><div class="bar-l"><span>Start of the year</span><b>529</b></div><div class="track"><i style="--w:48%"></i></div></div>
+        <div><div class="bar-l"><span>This year</span><b>More than 1,100</b></div><div class="track"><i style="--w:100%"></i></div></div>
+      </div>
+    </div>
+    <h3 class="prog">Growing reach and use of the website</h3>
+    <div class="nums three rise">
+      <div class="n y"><b class="count">12,230</b><span class="t">people visited the site</span></div>
+      <div class="n"><b class="count">15,233</b><span class="t">visits</span></div>
+      <div class="n b"><b class="count">21,140</b><span class="t">page views</span></div>
+    </div>
+    <p style="margin-top:-12px;font-weight:500">Website data, March 20 to December 25.</p>
+    <h3 class="prog">Developing and implementing digital tools</h3>
+    <ul class="rows">
+      <li class="rise"><h3>The renewed Hopa website</h3><p>One gateway to information, services and scholarships for teens and young adults, in Hebrew and Arabic.</p></li>
+      <li class="rise"><h3>Tikva, a smart digital assistant for finding services</h3><p>Lets every young person find the right service through a simple conversation.</p></li>
+      <li class="rise"><h3>The partnership with Sahar</h3><p>Making emotional and mental health support accessible to young people, directly from the Hopa website.</p></li>
+      <li class="rise"><h3>HOPA Secure, a management, tracking and oversight system</h3><p>One infrastructure for supporting alumni over time: an up to date picture, tracking of every request until it is closed, reports and oversight.</p></li>
+      <li class="rise"><h3>Needs mapping questionnaires and service matching</h3><p>Systematic mapping of alumni needs, as the basis for personally matched services.</p></li>
+      <li class="rise"><h3>My Future Picture</h3><p>A tool for planning the next steps of 11th and 12th grade students, giving the school a picture of each student's direction. In pilot in the AMIT network.</p></li>
+      <li class="rise"><h3>Managing school work plans</h3><p>Planning and tracking each school's annual work plan, in one system.</p></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="ch blush" aria-labelledby="c8"><svg class="bunting" aria-hidden="true"><rect width="100%" height="44" fill="url(#flags)"/></svg><div class="ch-in">
+  <div class="ch-head"><h2 id="c8">Moves we have begun to advance toward 2027</h2></div>
+  <ol class="goals ch-body">
+    <li><h3>A pilot for expanding our activity in the north</h3></li>
+    <li><h3>Developing a network of volunteer experts to support alumni in military service, education and employment</h3></li>
+    <li><h3>Broader cooperation with employers and creating job opportunities</h3></li>
+    <li><h3>Developing pathways into grades 13 and 14</h3></li>
+    <li><h3>Expanding digital access to services for more young people</h3></li>
+  </ol>
+</div></section>
+
+<section class="ch white" aria-labelledby="c7"><svg class="bunting" aria-hidden="true"><rect width="100%" height="44" fill="url(#flags)"/></svg><div class="ch-in">
+  <div class="ch-head"><h2 id="c7">Strategic goals for 2027</h2></div>
+  <ol class="goals ch-body">
+    <li><h3>Expanding our activity to 88 frameworks</h3><p>With a dedicated staff member for every school from day one.</p></li>
+    <li><h3>Establishing Hopa as a national model for advancing social mobility</h3><p>The Hopa conference on social mobility, and formally writing up the model.</p></li>
+    <li><h3>Developing a system for measuring and evaluating outcomes</h3><p>Data from schools on dropout, enlistment, pre-army academies and grades 13 and 14.</p></li>
+  </ol>
+</div></section>
+
+</main>
+
+<section class="finale" data-party aria-labelledby="fin"><svg class="bunting" aria-hidden="true"><rect width="100%" height="44" fill="url(#flags)"/></svg>
+  <p class="thanks" style="margin-top:0">Thank you to our coordinators' community, the heart of our model</p>
+  <p>And to the school principals and Hopa coordinators, who do the daily work of education and are there for the students and the alumni.</p>
+  <div class="belt people" tabindex="0" role="group" aria-label="Our coordinators' community"><div class="belt-in">
+    <ul class="faces">
+      <li><img src="/2026/photos/rakazim/rakaz-0.jpg" alt="Monique Ifrach Maman" width="96" height="96" loading="lazy"><b>Monique Ifrach Maman</b><span>Amal Ramat David</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-1.jpg" alt="Avichai Harir" width="96" height="96" loading="lazy"><b>Avichai Harir</b><span>Atid Shamayim, Kiryat Motzkin</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-2.jpg" alt="Zohour Alobra" width="96" height="96" loading="lazy"><b>Zohour Alobra</b><span>Amal Technological, Rahat</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-3.jpg" alt="Talia Barnea" width="96" height="96" loading="lazy"><b>Talia Barnea</b><span>Sheikh Danun High School, Amka</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-4.jpg" alt="Mor" width="96" height="96" loading="lazy"><b>Mor</b><span>Amal Ramat David</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-5.jpg" alt="Lee Arnan" width="96" height="96" loading="lazy"><b>Lee Arnan</b><span>The Social High School, Tel Aviv Jaffa</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-6.jpg" alt="Tali Yona" width="96" height="96" loading="lazy"><b>Tali Yona</b><span>ORT Tzur Barak</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-7.jpg" alt="Maria Diab" width="96" height="96" loading="lazy"><b>Maria Diab</b><span>ORT Carmel, Haifa</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-8.jpg" alt="Samer Miari" width="96" height="96" loading="lazy"><b>Samer Miari</b><span>Al Amani Technological, Sakhnin</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-9.jpg" alt="Hiyam Azbarga" width="96" height="96" loading="lazy"><b>Hiyam Azbarga</b><span>Dror Neve Midbar</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-10.jpg" alt="Riki Messas" width="96" height="96" loading="lazy"><b>Riki Messas</b><span>Yotzer Amal Technological, Ashdod</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-11.jpg" alt="Ali Othman" width="96" height="96" loading="lazy"><b>Ali Othman</b><span>Atid Ibdaa, Bir al Maksur</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-12.jpg" alt="Tohar Mercedes Cohen" width="96" height="96" loading="lazy"><b>Tohar Mercedes Cohen</b><span>ORT Marom, Acre</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-13.jpg" alt="Rania Hajo" width="96" height="96" loading="lazy"><b>Rania Hajo</b><span>Lakiya Technological</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-14.jpg" alt="Levana Gil Ben Hamo" width="96" height="96" loading="lazy"><b>Levana Gil Ben Hamo</b><span>Atid Yotzer Magshimim, Karmiel</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-15.jpg" alt="Yaakov Grunsfeld" width="96" height="96" loading="lazy"><b>Yaakov Grunsfeld</b><span>ORT Beit HaArava</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-16.jpg" alt="Mohammad Ghazal" width="96" height="96" loading="lazy"><b>Mohammad Ghazal</b><span>Al Amani Technological, Sakhnin</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-17.jpg" alt="Malsha Hanin" width="96" height="96" loading="lazy"><b>Malsha Hanin</b><span>ORT Carmel, Haifa</span></li>
+    </ul>
+    <ul class="faces" aria-hidden="true">
+      <li><img src="/2026/photos/rakazim/rakaz-0.jpg" alt="" width="96" height="96" loading="lazy"><b>Monique Ifrach Maman</b><span>Amal Ramat David</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-1.jpg" alt="" width="96" height="96" loading="lazy"><b>Avichai Harir</b><span>Atid Shamayim, Kiryat Motzkin</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-2.jpg" alt="" width="96" height="96" loading="lazy"><b>Zohour Alobra</b><span>Amal Technological, Rahat</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-3.jpg" alt="" width="96" height="96" loading="lazy"><b>Talia Barnea</b><span>Sheikh Danun High School, Amka</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-4.jpg" alt="" width="96" height="96" loading="lazy"><b>Mor</b><span>Amal Ramat David</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-5.jpg" alt="" width="96" height="96" loading="lazy"><b>Lee Arnan</b><span>The Social High School, Tel Aviv Jaffa</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-6.jpg" alt="" width="96" height="96" loading="lazy"><b>Tali Yona</b><span>ORT Tzur Barak</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-7.jpg" alt="" width="96" height="96" loading="lazy"><b>Maria Diab</b><span>ORT Carmel, Haifa</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-8.jpg" alt="" width="96" height="96" loading="lazy"><b>Samer Miari</b><span>Al Amani Technological, Sakhnin</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-9.jpg" alt="" width="96" height="96" loading="lazy"><b>Hiyam Azbarga</b><span>Dror Neve Midbar</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-10.jpg" alt="" width="96" height="96" loading="lazy"><b>Riki Messas</b><span>Yotzer Amal Technological, Ashdod</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-11.jpg" alt="" width="96" height="96" loading="lazy"><b>Ali Othman</b><span>Atid Ibdaa, Bir al Maksur</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-12.jpg" alt="" width="96" height="96" loading="lazy"><b>Tohar Mercedes Cohen</b><span>ORT Marom, Acre</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-13.jpg" alt="" width="96" height="96" loading="lazy"><b>Rania Hajo</b><span>Lakiya Technological</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-14.jpg" alt="" width="96" height="96" loading="lazy"><b>Levana Gil Ben Hamo</b><span>Atid Yotzer Magshimim, Karmiel</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-15.jpg" alt="" width="96" height="96" loading="lazy"><b>Yaakov Grunsfeld</b><span>ORT Beit HaArava</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-16.jpg" alt="" width="96" height="96" loading="lazy"><b>Mohammad Ghazal</b><span>Al Amani Technological, Sakhnin</span></li>
+      <li><img src="/2026/photos/rakazim/rakaz-17.jpg" alt="" width="96" height="96" loading="lazy"><b>Malsha Hanin</b><span>ORT Carmel, Haifa</span></li>
+    </ul>
+  </div></div>
+  <h2 id="fin" style="margin-top:50px">Our partners on the journey</h2>
+  <p class="thanks">Thank you for walking with us</p>
+  <p>Every graduate who found a scholarship, every student who did not drop out and every school that joined us happened thanks to our partners.</p>
+  <div class="thanks-card">
+    <p class="special">Special thanks to <b>the Berelowitz Family Foundation, Mega&nbsp;Or and Yahalom Beyar Shamay</b> for a true partnership.</p>
+    <p class="special">And thank you to <b>Avi Roimi</b>, a legendary educator who broke the glass ceiling and who taught us, and still teaches us, that everything is possible.</p>
+  </div>
+  <ul class="lead-logos" aria-label="Special thanks">
+    <li><img src="/2026/photos/partners/berelowitz.png" alt="Berelowitz Family Foundation"></li>
+    <li><img src="/2026/photos/partners/mega-or.png" alt="Mega Or"></li>
+    <li><img src="/2026/photos/partners/yahalom.png" alt="Yahalom Beyar Shamay"></li>
+  </ul>
+  <div class="belt" tabindex="0" role="group" aria-label="Our partners"><div class="belt-in">
+    <ul class="logos">
+      <li><img src="/2026/photos/partners/gutwirth.png" alt="Aharon Gutwirth Fund"></li>
+      <li><img src="/2026/photos/partners/yedidut.png" alt="International Fellowship of Christians and Jews"></li>
+      <li><img src="/2026/photos/partners/giving-group.png" alt="Giving Group Community"></li>
+      <li><img src="/2026/photos/partners/sfi.png" alt="SFI"></li>
+      <li><img src="/2026/photos/partners/levi-lassen.png" alt="Stichting Levi Lassen"></li>
+      <li><img src="/2026/photos/partners/welfare-ministry.png" alt="Ministry of Labor, Welfare and Social Services"></li>
+      <li><img src="/2026/photos/partners/jerusalem.png" alt="Jerusalem Municipality"></li>
+      <li><img src="/2026/photos/partners/mevoot-hermon.png" alt="Mevo'ot HaHermon Regional Council"></li>
+      <li><img src="/2026/photos/partners/hatzor.png" alt="Hatzor HaGlilit"></li>
+      <li><img src="/2026/photos/partners/ort-israel.jpg" alt="ORT Israel"></li>
+      <li><img src="/2026/photos/partners/ort-arava.jpg" alt="ORT Beit HaArava"></li>
+      <li><img src="/2026/photos/partners/atid.png" alt="Atid network"></li>
+      <li><img src="/2026/photos/partners/amit.png" alt="AMIT network"></li>
+      <li><img src="/2026/photos/partners/amal.png" alt="Amal network"></li>
+      <li><img src="/2026/photos/partners/dror.png" alt="Dror Educational Centers"></li>
+      <li><img src="/2026/photos/partners/nachalim.png" alt="Nachalim"></li>
+    </ul>
+    <ul class="logos" aria-hidden="true">
+      <li><img src="/2026/photos/partners/gutwirth.png" alt=""></li>
+      <li><img src="/2026/photos/partners/yedidut.png" alt=""></li>
+      <li><img src="/2026/photos/partners/giving-group.png" alt=""></li>
+      <li><img src="/2026/photos/partners/sfi.png" alt=""></li>
+      <li><img src="/2026/photos/partners/levi-lassen.png" alt=""></li>
+      <li><img src="/2026/photos/partners/welfare-ministry.png" alt=""></li>
+      <li><img src="/2026/photos/partners/jerusalem.png" alt=""></li>
+      <li><img src="/2026/photos/partners/mevoot-hermon.png" alt=""></li>
+      <li><img src="/2026/photos/partners/hatzor.png" alt=""></li>
+      <li><img src="/2026/photos/partners/ort-israel.jpg" alt=""></li>
+      <li><img src="/2026/photos/partners/ort-arava.jpg" alt=""></li>
+      <li><img src="/2026/photos/partners/atid.png" alt=""></li>
+      <li><img src="/2026/photos/partners/amit.png" alt=""></li>
+      <li><img src="/2026/photos/partners/amal.png" alt=""></li>
+      <li><img src="/2026/photos/partners/dror.png" alt=""></li>
+      <li><img src="/2026/photos/partners/nachalim.png" alt=""></li>
+    </ul>
+  </div></div>
+  <a class="btn" href="https://hopa.org.il" target="_blank" rel="noopener">Visit the Hopa website</a>
+</section>
+
+<footer>
+  <a href="https://hopa.org.il" target="_blank" rel="noopener"><img src="/2026/hopa-logo.png" alt="Hopa"></a>
+  <p>Hopa, <a href="https://hopa.org.il" target="_blank" rel="noopener" dir="ltr">hopa.org.il</a></p>
+  <p>Monthly issues (in Hebrew): <a href="/">October</a> · <a href="/november">November</a> · <a href="https://meytalp-dev.github.io/hopa-nihul/midaon.html">2025/26 school year summary</a></p>
+</footer>
+
+<script>
+(function(){
+  var calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var els = [].slice.call(document.querySelectorAll('.rise'));
+  if (calm || !('IntersectionObserver' in window)) { els.forEach(function(e){ e.classList.add('in'); }); return; }
+
+  function countUp(el){
+    var end = el.textContent, to = +end.replace(/,/g,''), t0 = null;
+    requestAnimationFrame(function step(t){
+      t0 = t0 || t; var k = Math.min(1, (t - t0) / 1400);
+      el.textContent = k < 1 ? Math.round(to * (1 - Math.pow(1 - k, 3))).toLocaleString('en-US') : end;
+      if (k < 1) requestAnimationFrame(step);
+    });
+  }
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if (!e.isIntersecting) return;
+      io.unobserve(e.target); e.target.classList.add('in');
+      e.target.querySelectorAll('.count').forEach(countUp);
+    });
+  }, {threshold: .15});
+  els.forEach(function(e){ io.observe(e); });
+
+  var cv = document.getElementById('confetti'), cx = cv.getContext('2d'), bits = [], on = false;
+  var colors = ['#E8348A','#FFF200','#231F20','#FFFFFF'];
+  function size(){ cv.width = innerWidth; cv.height = innerHeight; }
+  size(); addEventListener('resize', size);
+  function party(n){
+    for (var i = 0; i < n; i++) bits.push({x:Math.random()*cv.width, y:-20-Math.random()*cv.height*.3, w:7+Math.random()*7, h:10+Math.random()*9,
+      vx:-1+Math.random()*2, vy:5+Math.random()*4, a:Math.random()*6.3, va:-.12+Math.random()*.24, c:colors[i%4]});
+    if (!on) { on = true; requestAnimationFrame(tick); }
+  }
+  function tick(){
+    cx.clearRect(0,0,cv.width,cv.height);
+    bits = bits.filter(function(b){ return b.y < cv.height + 30; });
+    bits.forEach(function(b){
+      b.x += b.vx; b.y += b.vy; b.a += b.va;
+      cx.save(); cx.translate(b.x,b.y); cx.rotate(b.a); cx.scale(1, Math.cos(b.a*2)*.6+.4);
+      cx.fillStyle = b.c; cx.fillRect(-b.w/2,-b.h/2,b.w,b.h); cx.restore();
+    });
+    if (bits.length) requestAnimationFrame(tick); else { on = false; cx.clearRect(0,0,cv.width,cv.height); }
+  }
+  var n = innerWidth < 600 ? 60 : 130;
+  setTimeout(function(){ party(n); }, 300);
+})();
+</script>
+</body>
+</html>
